@@ -405,4 +405,4 @@ Este proyecto está licenciado bajo la Licencia MIT - ver el archivo [LICENSE](L
 <div align="center">
   <p>Hecho por el equipo de ReflexoPeru</p>
   <p>© 2025 ReflexoPeru. Todos los derechos reservados.</p>
-</div>
+</div>Cambio de prueba
